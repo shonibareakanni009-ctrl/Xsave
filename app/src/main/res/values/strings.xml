@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Xsave</string>
+    <string name="accessibility_service_description">Xsave uses accessibility to help keep the restricted power-saving mode active.</string>
+    <string name="device_admin_description">Xsave device admin for lockdown mode.</string>
+</resources>
